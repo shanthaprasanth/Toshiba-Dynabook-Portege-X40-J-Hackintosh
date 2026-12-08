@@ -1,13 +1,17 @@
 
 # Dynabook Hackintosh
 
-**The first documented macOS Tahoe boot on a Dynabook X40-J — to my knowledge.**
+**The first documented macOS Tahoe boot on a Dynabook X40-J.**
 
 A milestone in taking macOS beyond Apple hardware.
 
-\<p align="center">   \<img src="screenshots/macos-desktop.png" width="100%" alt="macOS Tahoe running on Dynabook X40-J"> \</p>
+<p align="center">
+  <img src="screenshots/macos-desktop.png" width="100%" alt="macOS Tahoe running on Dynabook X40-J">
+</p>
 
-\<p align="center">   \*\*Dynabook X40-J\*\* · \*\*macOS Tahoe\*\* · \*\*OpenCore\*\* \</p>
+<p align="center">
+  <strong>Dynabook X40-J</strong> · <strong>macOS Tahoe</strong> · <strong>OpenCore</strong>
+</p>
 
 ---
 
@@ -15,34 +19,30 @@ A milestone in taking macOS beyond Apple hardware.
 
 Successfully booting macOS Tahoe on the Dynabook X40-J.
 
-To my knowledge, this is the first publicly documented successful macOS Tahoe boot on this Dynabook model. This project records the process, the working configuration, hardware discoveries, and future improvements.
+To my knowledge, this is the first publicly documented successful macOS Tahoe boot on this Dynabook model.
 
 ## Hardware
 
-| Component        | Specification        |
-| ---------------- | -------------------- |
-| Laptop           | Dynabook X40-J       |
-| Processor        | Intel Core i7-1185G7 |
-| Graphics         | Intel Iris Xe        |
-| Display          | 1920 × 1080          |
-| Bootloader       | OpenCore             |
-| Operating system | macOS Tahoe          |
+| Component | Specification |
+|---|---|
+| Laptop | Dynabook X40-J |
+| Processor | Intel Core i7-1185G7 |
+| Graphics | Intel Iris Xe |
+| Display | 1920 × 1080 |
+| Bootloader | OpenCore |
+| Operating system | macOS Tahoe |
 
-## Project Status
+## Screenshots
 
-- [x] macOS installation
-- [x] Successful boot on Dynabook X40-J
-- [x] EFI backup
-- [x] Public configuration sanitisation
-- [ ] Complete hardware compatibility testing
-- [ ] Power management optimisation
-- [ ] Documentation and installation testing
+<p align="center">
+  <img src="screenshots/macos-system.png" width="85%" alt="Dynabook macOS system information">
+</p>
 
-## Repository Structure
+## Project Structure
 
 ```text
 Dynabook-Hackintosh/
-├── EFI/
+├── EFI/                 # Local EFI; publication pending review
 ├── docs/
 │   └── INSTALLATION.md
 ├── screenshots/
@@ -56,16 +56,33 @@ Dynabook-Hackintosh/
 
 See [Installation Guide](docs/INSTALLATION.md).
 
-**Important:** The published EFI configuration is a sanitised reference, not a ready-to-boot EFI. Generate your own SMBIOS values and review the configuration before using it.
+## Project Status
+
+- [x] macOS installation
+- [x] Successful boot on Dynabook X40-J
+- [x] EFI backup
+- [x] Initial project documentation
+- [ ] EFI validation and publication
+- [ ] Hardware compatibility testing
+- [ ] Power management optimisation
 
 ## Disclaimer
 
-This is an experimental, hardware-specific project. Compatibility is not guaranteed. Always back up your data before attempting installation.
+Experimental, hardware-specific project. Compatibility is not guaranteed. Always back up your data before installation.
 
 ---
 
-\<p align="center">
-&#x20; \*\*More Dynabook experiments are coming.\*\*
-&#x20; \<br>
-&#x20; Built and tested on real hardware.
-\</p>
+<p align="center">
+  <strong>More Dynabook experiments are coming.</strong>
+  <br>
+  Built and tested on real hardware.
+</p>
+
+
+
+
+
+
+
+
+
