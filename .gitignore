@@ -1,0 +1,17 @@
+# macOS files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+
+# Personal configuration
+*.private.plist
