@@ -18,7 +18,7 @@ A milestone in taking macOS beyond Apple hardware.
 ## The Achievement
 
 Successfully booting macOS Tahoe on the Dynabook X40-J.
-this is the first publicly documented successful macOS Tahoe boot on this Dynabook model.
+ and ,this is the first publicly documented successful macOS Tahoe boot on this Dynabook model.
 
 ## Hardware
 
